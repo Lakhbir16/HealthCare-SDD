@@ -80,6 +80,7 @@ export default function Layout() {
               className="btn-icon"
               onClick={handleLogout}
               title="Sign Out"
+              aria-label="Sign out"
             >
               <LogOut size={18} />
             </button>
